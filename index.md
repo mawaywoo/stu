@@ -3931,7 +3931,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
 1155. 汕头市金海湾酒店 1508 房，第二届大湾区代数学会议。2026-11-27 23:56
 
-1156. **因子代数范畴和 operad 代数范畴间的等价可以类似地理解为层范畴与代数的模范畴间的等价**，见 Proposition 2.2.29。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953) 2026-12-2 14:43
+1156. **因子代数范畴和 operad 代数范畴间的等价可以类似地理解为层范畴与代数的模范畴间的等价**，见 Proposition 2.2.29。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953) 2026-12-2 14:43 崇德苑 209 室
 
  
 
