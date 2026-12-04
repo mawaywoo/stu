@@ -1,12 +1,12 @@
 # Maway Woo's Home Page
 
-**数据的打碎重组** 
+**数据的打碎重组以及借助运算/结构的数据删除（1157）** 
 
 **见 1070 条：凡是可思的都可以被清楚地思考。凡是可说的都可以用文字清楚地叙说。而做数学的过程则是将你所思考的模糊数学对象用语言清楚地表达出来。我不知道数学家在思考一个还没有定义只有模糊印象的对象时，在那灵光还差一闪的时刻，会不会感受到语言的乏力。**
 
 **高阶范畴、高阶代数 = 用【高效的语言】清晰地表达模糊的想法和高阶相容的数据**
 
-**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157**
+**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158**
 
 ![ME](https://github.com/mawaywoo/stu/blob/main/psb.jpg)
 
@@ -3938,7 +3938,9 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       **正是这些额外的结构使得我们可以删除非本质的数据**：比如拓扑空间上的层或者因子代数可以约化到disk上，这是因为层的结构可以让我们恢复在其他开集上的取值，见 Proposition 2.2.29 and Remark 2.3.8。2026-12-2 20:15 崇德苑 209 室
 
-1158. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
+      为了得以删除一些数据，常用的模式就是：**寻找一些运算或者结构（如线性运算或者向量空间结构），删掉能够通过这些运算恢复出来的数据，进而得到最本质的数据（如向量空间的基，有了基，通过线性运算就可以恢复所有数据）**。⚠️ 各种范畴的等价也可以通过数据重组或者通过运算约化。2026-12-4 16:59 崇德苑 209 室
+
+1159. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
  
 
