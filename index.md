@@ -487,6 +487,7 @@ higher category theory, higher topos theory, higher algebra, math physics, quant
 [FRG workshop on higher categories and geometry](https://antieau.github.io/workshops/2026-03-frg.html) | [Seminars in Higher Category Theory](https://mathvideos.org/seminars/category-theory/higher-category-theory/) | [Jack Romo - Homotopy Bicategories of (infinity,2)-categories](https://www.youtube.com/watch?v=1YYWFcqKkSY&t=402s) |
 [Mitchell Taylo: Lean for the working mathematician 2026.10.13](https://www.youtube.com/watch?v=D5vkKgZVChc) | [mathlib](https://leanprover-community.github.io/) | [Kevin Buzzard - Mathematical Foundations of AI Conference 2026](https://www.youtube.com/watch?v=5FsNMoEDDfw) |
 [【漫士】AI怎么让NS方程爆炸的？流体力学不存在了？](https://www.youtube.com/watch?v=qCcAwWpHtPE) | [Gustavo Jasso: Deriving a theorem of Ladkani](https://www.youtube.com/watch?v=ZE6eVk6ETW8) | [袁新意 AI-generated paper](https://mathhelm.org/) |
+[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | []() | []() |
 []() |
 
 
@@ -3936,6 +3937,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 1157. **在考虑数据的打碎重组或者本质删减时，一定要弄清是作为什么结构的本质删减**。比如，作为集合，不能删任何元素，因为没有结构让你恢复删除的数据；作为向量空间，可以留下基，因为向量空间的线性运算可以让你恢复缺失的数据；作为层，拓扑可以让你恢复删除的数据；作为张量范畴，张量运算可以让你恢复删除的数据等等。
 
       **正是这些额外的结构使得我们可以删除非本质的数据**：比如拓扑空间上的层或者因子代数可以约化到disk上，这是因为层的结构可以让我们恢复在其他开集上的取值，见 Proposition 2.2.29 and Remark 2.3.8。2026-12-2 20:15 崇德苑 209 室
+
+1158. 在 16:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
  
 
