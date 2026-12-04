@@ -3938,7 +3938,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       **正是这些额外的结构使得我们可以删除非本质的数据**：比如拓扑空间上的层或者因子代数可以约化到disk上，这是因为层的结构可以让我们恢复在其他开集上的取值，见 Proposition 2.2.29 and Remark 2.3.8。2026-12-2 20:15 崇德苑 209 室
 
-1158. 在 16:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
+1158. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
  
 
