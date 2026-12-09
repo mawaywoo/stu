@@ -3942,6 +3942,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
 1159. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
+1160. 高阶 Morita 范畴里的**各阶态射都是一个因子代数**（即**态射以及它的 domain 和 codomain**都是因子代数!）；虽然各阶态射的本质都是因子代数，但是这些因子代数是各不相同且互相联系的，它们**建立联系的方式在于这些因子代数底下的拓扑空间**，通过不同的拓扑空间之间的转化实现不同因子代数间的联系。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 2026-12-9 9:31 湖光校区敏学楼 203 教室
+
  
 
 
