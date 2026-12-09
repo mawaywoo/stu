@@ -3947,7 +3947,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
 1160. **由开子集（拓扑）数据产生 operad，进而产生其代数，通过层范畴和代数模范畴的等价思想（见 1156 条），我们由开子集产生了因子代数**。通过前面的学习和积累，慢慢可以读懂高阶范畴的很多文献了。[Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) 2026-12-9 16:21 崇德苑 209 室
 
-      **通过底下拓扑空间的变化来建立因子代数的联系（推出、拉回等）**，见 9:47；**将开集约化到圆盘基（见 27:00）可以理解为数据的本质删除和恢复**，见 1157 条 [Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) 2026-12-9 21:16 崇德苑 209 室
+      **通过底下拓扑空间的变化来建立因子代数的联系（推出、拉回等）**，见 9:47；**将开集约化到圆盘基（见 27:00）可以理解为数据的本质删除和恢复**，见 1157 条；这节都是在考虑**数据的本质删除和恢复**，如 40:00 开集 U 和基 B 上的因子代数范畴等价。[Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) 2026-12-9 21:16 崇德苑 209 室
 
 
  
