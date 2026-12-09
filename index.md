@@ -6,7 +6,7 @@
 
 **高阶范畴、高阶代数 = 用【高效的语言】清晰地表达模糊的想法和高阶相容的数据**
 
-**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158, 1159**
+**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158, 1159, 1160**
 
 ![ME](https://github.com/mawaywoo/stu/blob/main/psb.jpg)
 
@@ -487,7 +487,7 @@ higher category theory, higher topos theory, higher algebra, math physics, quant
 [FRG workshop on higher categories and geometry](https://antieau.github.io/workshops/2026-03-frg.html) | [Seminars in Higher Category Theory](https://mathvideos.org/seminars/category-theory/higher-category-theory/) | [Jack Romo - Homotopy Bicategories of (infinity,2)-categories](https://www.youtube.com/watch?v=1YYWFcqKkSY&t=402s) |
 [Mitchell Taylo: Lean for the working mathematician 2026.10.13](https://www.youtube.com/watch?v=D5vkKgZVChc) | [mathlib](https://leanprover-community.github.io/) | [Kevin Buzzard - Mathematical Foundations of AI Conference 2026](https://www.youtube.com/watch?v=5FsNMoEDDfw) |
 [【漫士】AI怎么让NS方程爆炸的？流体力学不存在了？](https://www.youtube.com/watch?v=qCcAwWpHtPE) | [Gustavo Jasso: Deriving a theorem of Ladkani](https://www.youtube.com/watch?v=ZE6eVk6ETW8) | [袁新意 AI-generated paper](https://mathhelm.org/) |
-[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | [Claudia Scheimbauer: Towards a SymTFT Using Dualizability (November 19, 2026)](https://www.youtube.com/watch?v=yXJrlGKfiXA) | []() |
+[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | [Claudia Scheimbauer: Towards a SymTFT Using Dualizability (November 19, 2026)](https://www.youtube.com/watch?v=yXJrlGKfiXA) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) |
 []() |
 
 
@@ -3943,6 +3943,9 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 1158. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
 1159. 高阶 Morita 范畴里的**各阶态射都是一个因子代数**（即**态射以及它的 domain 和 codomain**都是因子代数!）；虽然各阶态射的本质都是因子代数，但是这些因子代数是各不相同且互相联系的，它们**建立联系的方式在于这些因子代数底下的拓扑空间**，通过不同的拓扑空间之间的转化实现不同因子代数间的联系。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 2026-12-9 9:31 湖光校区敏学楼 203 教室
+
+1160. **由开子集（拓扑）数据产生 operad，进而产生其代数，通过层范畴和代数模范畴的等价思想（见 1156 条），我们由开子集产生了因子代数**。通过前面的学习和积累，慢慢可以读懂高阶范畴的很多文献了。[Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) 2026-12-9 16:21 崇德苑 209 室
+
 
  
 
