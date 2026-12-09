@@ -6,7 +6,7 @@
 
 **高阶范畴、高阶代数 = 用【高效的语言】清晰地表达模糊的想法和高阶相容的数据**
 
-**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158**
+**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158, 1159**
 
 ![ME](https://github.com/mawaywoo/stu/blob/main/psb.jpg)
 
@@ -3940,9 +3940,9 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       为了得以删除一些数据，常用的模式就是：**寻找一些运算或者结构（如线性运算或者向量空间结构），删掉能够通过这些运算恢复出来的数据，进而得到最本质的数据（如向量空间的基，有了基，通过线性运算就可以恢复所有数据）**。⚠️ 各种范畴的等价也可以通过数据重组或者通过运算约化。2026-12-4 16:59 崇德苑 209 室
 
-1159. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
+1158. 在 16:00 and 27:00 中，将 topos 刻化为 stack 的思想可以理解为：**将 topos 用由 local L（or toplogical space T） 构成的 topos Sh(L) (or Sh(T)) 去衡量和恢复**。[Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) 2026-12-4 16:34 崇德苑 209 室
 
-1160. 高阶 Morita 范畴里的**各阶态射都是一个因子代数**（即**态射以及它的 domain 和 codomain**都是因子代数!）；虽然各阶态射的本质都是因子代数，但是这些因子代数是各不相同且互相联系的，它们**建立联系的方式在于这些因子代数底下的拓扑空间**，通过不同的拓扑空间之间的转化实现不同因子代数间的联系。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 2026-12-9 9:31 湖光校区敏学楼 203 教室
+1159. 高阶 Morita 范畴里的**各阶态射都是一个因子代数**（即**态射以及它的 domain 和 codomain**都是因子代数!）；虽然各阶态射的本质都是因子代数，但是这些因子代数是各不相同且互相联系的，它们**建立联系的方式在于这些因子代数底下的拓扑空间**，通过不同的拓扑空间之间的转化实现不同因子代数间的联系。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 2026-12-9 9:31 湖光校区敏学楼 203 教室
 
  
 
