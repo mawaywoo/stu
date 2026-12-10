@@ -488,7 +488,7 @@ higher category theory, higher topos theory, higher algebra, math physics, quant
 [Mitchell Taylo: Lean for the working mathematician 2026.10.13](https://www.youtube.com/watch?v=D5vkKgZVChc) | [mathlib](https://leanprover-community.github.io/) | [Kevin Buzzard - Mathematical Foundations of AI Conference 2026](https://www.youtube.com/watch?v=5FsNMoEDDfw) |
 [【漫士】AI怎么让NS方程爆炸的？流体力学不存在了？](https://www.youtube.com/watch?v=qCcAwWpHtPE) | [Gustavo Jasso: Deriving a theorem of Ladkani](https://www.youtube.com/watch?v=ZE6eVk6ETW8) | [袁新意 AI-generated paper](https://mathhelm.org/) |
 [Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | [Claudia Scheimbauer: Towards a SymTFT Using Dualizability (November 19, 2026)](https://www.youtube.com/watch?v=yXJrlGKfiXA) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) |
-[Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) | []() | []() |
+[Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 3/4, GeoTop Masterclass](https://www.youtube.com/watch?v=juFj4MAtlUo&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=3) | []() |
 []() |
 
 
@@ -3948,6 +3948,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 1160. **由开子集（拓扑）数据产生 operad，进而产生其代数，通过层范畴和代数模范畴的等价思想（见 1156 条），我们由开子集产生了因子代数**。通过前面的学习和积累，慢慢可以读懂高阶范畴的很多文献了。[Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) 2026-12-9 16:21 崇德苑 209 室
 
       **通过底下拓扑空间的变化来建立因子代数的联系（推出、拉回等）**，见 9:47；**将开集约化到圆盘基（见 27:00）可以理解为数据的本质删除和恢复**，见 1157 条；这节都是在考虑**数据的本质删除和恢复**，如 40:00 开集 U 和基 B 上的因子代数范畴等价，以及 44:00 的去掉乘性结构的 idea。[Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) 2026-12-9 21:16 崇德苑 209 室
+
+      [Tashi Walde, Assembly of Constructible Factorization Algebras, 3/4, GeoTop Masterclass](https://www.youtube.com/watch?v=juFj4MAtlUo&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=3)  2026-12-10 14:08 崇德苑 209 室
 
 
  
