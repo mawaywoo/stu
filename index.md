@@ -489,6 +489,7 @@ higher category theory, higher topos theory, higher algebra, math physics, quant
 [【漫士】AI怎么让NS方程爆炸的？流体力学不存在了？](https://www.youtube.com/watch?v=qCcAwWpHtPE) | [Gustavo Jasso: Deriving a theorem of Ladkani](https://www.youtube.com/watch?v=ZE6eVk6ETW8) | [袁新意 AI-generated paper](https://mathhelm.org/) |
 [Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | [Claudia Scheimbauer: Towards a SymTFT Using Dualizability (November 19, 2026)](https://www.youtube.com/watch?v=yXJrlGKfiXA) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) |
 [Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 3/4, GeoTop Masterclass](https://www.youtube.com/watch?v=juFj4MAtlUo&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=3) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) |
+[播种与收获](https://linguista.cn/library/persons/recoltes-et-semailles-i/) | []() | []() |
 []() |
 
 
