@@ -3951,7 +3951,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [Tashi Walde, Assembly of Constructible Factorization Algebras, 3/4, GeoTop Masterclass](https://www.youtube.com/watch?v=juFj4MAtlUo&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=3) 该报告讲了 [On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 的第 2 章的内容 2026-12-10 14:08 崇德苑 209 室
 
-      [Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) 2026-12-10 23:11 崇德苑 209 室
+      视频开始的定理和猜想可以分别从**数据的本质删除与恢复、数据的打碎重组**这两个角度去理解，见 2:18 和 5:47。[Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) 2026-12-10 23:11 崇德苑 209 室
 
 
  
