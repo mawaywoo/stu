@@ -3954,6 +3954,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       视频开始的定理和猜想可以分别从**数据的本质删除与恢复、数据的打碎重组**这两个角度去理解，见 2:18 and 11:44 和 5:47。[Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) 2026-12-10 23:11 崇德苑 209 室
 
+1161. 16:20 的 nCob 范畴定义的几何解释很生动。[Scheimbauer lecture 3](https://www.youtube.com/watch?v=Ya1OeWtyuuQ&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=7) 2026-12-14 16:28 崇德苑 209 室
+
 
  
 
