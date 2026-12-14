@@ -6,7 +6,7 @@
 
 **高阶范畴、高阶代数 = 用【高效的语言】清晰地表达模糊的想法和高阶相容的数据**
 
-**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158, 1159, 1160**
+**对高阶范畴的理解，见 1084-1087, 1101, 1104, 1110, 1115 条以及以后, 1135, 1136, 1139, 1140, 1141, 1143, 1144, 1148, 1151, 1152, 1154, 1156, 1157, 1158, 1159, 1160, 1161**
 
 ![ME](https://github.com/mawaywoo/stu/blob/main/psb.jpg)
 
@@ -3954,7 +3954,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       视频开始的定理和猜想可以分别从**数据的本质删除与恢复、数据的打碎重组**这两个角度去理解，见 2:18 and 11:44 和 5:47。[Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) 2026-12-10 23:11 崇德苑 209 室
 
-1161. 16:20 的 nCob 范畴定义的几何解释很生动，**对着几何很容易理解各个抽象符号背后的含义**，比如 18:25 表示边界两端比较光滑的一小段区间。[Scheimbauer lecture 3](https://www.youtube.com/watch?v=Ya1OeWtyuuQ&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=7) 2026-12-14 16:28 崇德苑 209 室
+1161. 16:20 的 nCob 范畴定义的几何解释很生动，**对着几何很容易理解各个抽象符号背后的含义**，比如 18:25 表示边界两端比较光滑的一小段区间；21:02 的公式可以理解为**数据的本质删除和恢复**，即数据的约化。[Scheimbauer lecture 3](https://www.youtube.com/watch?v=Ya1OeWtyuuQ&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=7) 2026-12-14 16:28 崇德苑 209 室
 
 
  
