@@ -3960,6 +3960,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       **The n-fold Segal space 是许多具体 (infinity, n)-category 的高效模型**，以下文献（见目录）中的各种高阶范畴（如：**高阶配边范畴、高阶 Morita 范畴、高阶拓扑场论、因子同调和因子代数**等）【都】选择用无穷 n-重 Segal 空间作为模型，许多高阶范畴**用该统一的模型也便于对它们进行比较和转化**。[Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 2026-12-15 15:02 湖光校区敏学楼 303 教室
 
+      高效数据和低效数据：所有信息**压缩**到一个数据而不需要多个数据，那么这个数据就是高效的，**也许 AI 最擅长寻找这样的高效/高度压缩的数据**，一个数据能恢复所有信息。正是因为高度压缩性，所以寻找这样的数据才会极具技巧性，以及该数据的高度抽象性。2026-12-16 8:36 湖光校区敏学楼 303 教室
+
 
 
  
