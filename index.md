@@ -3956,7 +3956,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
 1161. 16:20 的 nCob 范畴定义的几何解释很生动，**对着几何很容易理解各个抽象符号背后的含义**，比如 18:25 表示边界两端比较光滑的一小段区间；21:02 的公式可以理解为**数据的本质删除和恢复**，即数据的约化。[Scheimbauer lecture 3](https://www.youtube.com/watch?v=Ya1OeWtyuuQ&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=7) 2026-12-14 16:28 崇德苑 209 室
 
-      将该视频的 8:40 的定义和上一自然段中的 16:20 的 nCob 定义的几何解释对比着理解；此处**无穷维的 Bordism 范畴（很有趣的一个无穷范畴！）可以理解为有许多个小的拓扑空间 B(I_k) 上的“层”拼接起来的一个 Segal 空间**，见 18:20。[Scheimbauer lecture 4](https://www.youtube.com/watch?v=WcwScwT601w&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=8&t=45s) 2026-12-15 11:06 崇德苑 209 室
+      将该视频的 8:40 的定义和上一自然段中的 16:20 的 nCob 定义的几何解释对比着理解；此处**无穷维的 Bordism 范畴（很有趣的一个无穷范畴！）可以理解为有许多个小的拓扑空间 B(I_k) 上的“层”拼接起来的一个 Segal 空间**，见 18:20；45:21 对 B(I_k) 进一步推广。[Scheimbauer lecture 4](https://www.youtube.com/watch?v=WcwScwT601w&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=8&t=45s) 2026-12-15 11:06 崇德苑 209 室
 
       **The n-fold Segal space 是许多具体 (infinity, n)-category 的高效模型**，以下文献（见目录）中的各种高阶范畴（如：**高阶配边范畴、高阶 Morita 范畴、高阶拓扑场论、因子同调和因子代数**等）【都】选择用无穷 n-重 Segal 空间作为模型，许多高阶范畴**用该统一的模型也便于对它们进行比较和转化**。[Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 2026-12-15 15:02 湖光校区敏学楼 303 教室
 
