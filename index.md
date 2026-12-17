@@ -3958,9 +3958,11 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       将该视频的 8:40 的定义和上一自然段中的 16:20 的 nCob 定义的几何解释对比着理解；此处**无穷维的 Bordism 范畴（很有趣的一个无穷范畴！）可以理解为有许多个小的拓扑空间 B(I_k) 上的“层”拼接起来的一个 Segal 空间**，见 18:20；45:21 对 B(I_k) 进一步推广。[Scheimbauer lecture 4](https://www.youtube.com/watch?v=WcwScwT601w&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=8&t=45s) 2026-12-15 11:06 崇德苑 209 室
 
-      **The n-fold Segal space 是许多具体 (infinity, n)-category 的高效模型**，以下文献（见目录）中的各种高阶范畴（如：**高阶配边范畴、高阶 Morita 范畴、高阶拓扑场论、因子同调和因子代数**等）【都】选择用无穷 n-重 Segal 空间作为模型，许多高阶范畴**用该统一的模型也便于对它们进行比较和转化**。[Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 2026-12-15 15:02 湖光校区敏学楼 303 教室
+      **The n-fold Segal space 是许多具体 (infinity, n)-category 的高效模型**，以下文献（见目录）中的各种高阶范畴（如：**高阶配边范畴、高阶 Morita 范畴、高阶拓扑场论、因子同调和因子代数**等）【都】选择用无穷 n-重 Segal 空间作为模型，许多高阶范畴**用该统一的模型也便于对它们进行比较和转化**；Denition 1.3.2. 的条件 (ii) 可以借助第 7 页的图来理解：X_{i,j} 编码对象、两种 1-态射、二态射，并且**有些 1-态射需要等同为对象 X_{0,0}，条件 (ii) 正是用于描述哪些指标等同为对象**。[Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 2026-12-15 15:02 湖光校区敏学楼 303 教室
 
       高效数据和低效数据：所有信息**压缩**到一个数据而不需要多个数据，那么这个数据就是高效的，**也许 AI 最擅长寻找这样的高效/高度压缩的数据**，一个数据能恢复所有信息。正是因为高度压缩性，所以寻找这样的数据才会极具技巧性，以及该数据的高度抽象性。2026-12-16 8:36 湖光校区敏学楼 303 教室
+
+      [Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
 
 
 
