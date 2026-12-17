@@ -3946,7 +3946,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
 1159. 高阶 Morita 范畴里的**各阶态射都是一个因子代数**（即**态射以及它的 domain 和 codomain**都是因子代数!）；虽然各阶态射的本质都是因子代数，但是这些因子代数是各不相同且互相联系的，它们**建立联系的方式在于这些因子代数底下的拓扑空间**，通过不同的拓扑空间之间的转化实现不同因子代数间的联系。[On dualizability and invertibility in the higher Morita category](https://arxiv.org/pdf/2607.16953v3) 2026-12-9 9:31 湖光校区敏学楼 203 教室
 
-1160. **由开子集（拓扑）数据产生 operad，进而产生其代数，通过层范畴和代数模范畴的等价思想（见 1156 条），我们由开子集产生了因子代数**。通过前面的学习和积累，慢慢可以读懂高阶范畴的很多文献了。[Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) 2026-12-9 16:21 崇德苑 209 室
+1160. **由开子集（拓扑）数据产生 operad，进而产生其代数，通过层范畴和代数模范畴的等价思想（见 1156 条），我们由开子集产生了因子代数（结合 1161 的第五自然段，区分因子同调和因子代数）**。通过前面的学习和积累，慢慢可以读懂高阶范畴的很多文献了。[Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) 2026-12-9 16:21 崇德苑 209 室
 
       **通过底下拓扑空间的变化来建立因子代数的联系（推出、拉回等）**，见 9:47；**将开集约化到圆盘基（见 27:00）可以理解为数据的本质删除和恢复**，见 1157 条；这节都是在考虑**数据的本质删除和恢复（我很喜欢这个角度去看问题， 结合 1157 条，还有另一个角度就是数据的打碎重组⚠️）**，如 40:00 开集 U 和基 B 上的因子代数范畴等价，以及 44:00 的去掉乘性结构的 idea。[Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) 2026-12-9 21:16 崇德苑 209 室
 
@@ -3962,7 +3962,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       高效数据和低效数据：所有信息**压缩**到一个数据而不需要多个数据，那么这个数据就是高效的，**也许 AI 最擅长寻找这样的高效/高度压缩的数据**，一个数据能恢复所有信息。正是因为高度压缩性，所以寻找这样的数据才会极具技巧性，以及该数据的高度抽象性。2026-12-16 8:36 湖光校区敏学楼 303 教室
 
-      **因子同调的切除定理以及因子同调的作用**见 30:00 的解释；因子同调和因子代数的区别可以理解为**层范畴与代数模范畴**的区别，**因子同调本质是函子的左 Kan 扩张，而因子代数本质是 operad 的代数**，见 46:00。[Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
+      **因子同调的切除定理以及因子同调的作用**见 30:00 的解释；因子同调和因子代数的区别可以理解为**层范畴与代数模范畴**的区别（结合 1160 的第一自然段），**因子同调本质是函子的左 Kan 扩张，而因子代数本质是 operad 的代数**，见 46:00。[Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
 
 
 
