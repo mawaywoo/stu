@@ -3964,7 +3964,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       **因子同调的切除定理以及因子同调的作用**见 30:00 的解释；因子同调和因子代数的区别可以理解为**层范畴与代数模范畴**的区别（结合 1160 的第一自然段），**因子同调本质是函子的左 Kan 扩张，而因子代数本质是 operad 的代数**，见 46:00；59:00 形象地解释了**因子代数和 E_n-代数的对应**，以及局部常值和可构造的因子代数（**底空间的开子集是不是同种类型的：比如没有固定点的开集和有一个固定点的开集是不一样的，对开集 D_1 ——> D_2 的局部化意味着要不要把这两个开子集的取值等同，这体现了是不是局部常值的**）对于刻画 E_n-代数与它们之间的双模的对应。[Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
 
-      [Scheimbauer lecture 6](https://www.youtube.com/watch?v=1oqHSLanh4c&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=11) 2026-12-17 16:14 崇德苑 209 室
+      视频开始的时候解释了**局部常值和可构造因子带书店区别在于底空间上的开子集是不是同种类型的，这关系到它们上的取值是不是一样的还是可拼接构建的**。[Scheimbauer lecture 6](https://www.youtube.com/watch?v=1oqHSLanh4c&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=11) 2026-12-17 16:14 崇德苑 209 室
 
 
 
