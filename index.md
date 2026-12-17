@@ -3962,7 +3962,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       高效数据和低效数据：所有信息**压缩**到一个数据而不需要多个数据，那么这个数据就是高效的，**也许 AI 最擅长寻找这样的高效/高度压缩的数据**，一个数据能恢复所有信息。正是因为高度压缩性，所以寻找这样的数据才会极具技巧性，以及该数据的高度抽象性。2026-12-16 8:36 湖光校区敏学楼 303 教室
 
-      [Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
+      **因子代数的切除定理以及因子代数的作用**见 30:00 的解释。[Scheimbauer lecture 5](https://www.youtube.com/watch?v=ckmJBXdsiA4&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=10&t=1374s) 2026-12-17 14:44 崇德苑 209 室
 
 
 
