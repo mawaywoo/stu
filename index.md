@@ -3968,6 +3968,9 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       小孙今明两天在湛江第二十一中学参加研究生入学考试，冷❄️ 2026-12-19 14:28 崇德苑 209 室
 
+      [Scheimbauer lecture 7](https://www.youtube.com/watch?v=02upJwCNht8&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=14) 2026-12-19 15:01 崇德苑 209 室
+
+
 
 
  
