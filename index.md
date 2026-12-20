@@ -3970,7 +3970,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [Scheimbauer lecture 7](https://www.youtube.com/watch?v=02upJwCNht8&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=14) 2026-12-19 15:01 崇德苑 209 室
 
-      前两节课关于拓扑空间的三角剖分解释得很清晰，而且给出具体的拓扑场论的例子（2-Cob 到 Vec 的函子，即拓扑不变量/函子 Z）。该系列课程值得细看，已丰富自己在拓扑理论的短板。[量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) 2026-12-19 15:52 崇德苑 209 室
+      前两节课关于拓扑空间的三角剖分解释得很清晰，而且给出具体的拓扑场论的例子（2-Cob 到 Vec 的函子，即拓扑不变量/函子 Z_G，由群代数这个特殊的代数 A 产生的函子/拓扑场论 Z_A）。该系列课程值得细看，已丰富自己在拓扑理论的短板。[量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) 2026-12-19 15:52 崇德苑 209 室
 
 
       
