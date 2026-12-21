@@ -3970,7 +3970,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [Scheimbauer lecture 7](https://www.youtube.com/watch?v=02upJwCNht8&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=14) 2026-12-19 15:01 崇德苑 209 室
 
-      Lurie 介绍了 Atiyah 原始的 TQFT 定义和 **once**-extended TQFT and **fully**-extended TQFT 定义。[The Classification of Extended Topological Field Theories -Jacob Lurie](https://www.youtube.com/watch?v=svsidHyNk1k&t=5724s) 2026-12-20 19:47 崇德苑 209 室
+      Lurie 介绍了 Atiyah 原始的 TQFT 定义和 **once**-extended TQFT and **fully**-extended TQFT 定义；**1:28:40 的例子很好地解释了为什么 1-dim TQFT 为什么由向量空间 V 决定**。[The Classification of Extended Topological Field Theories -Jacob Lurie](https://www.youtube.com/watch?v=svsidHyNk1k&t=5724s) 2026-12-20 19:47 崇德苑 209 室
 
 1162. **前两节课关于拓扑空间的三角剖分解释得很清晰，而且给出具体的拓扑场论的例子（2-Cob 到 Vec 的函子，即拓扑不变量/函子 Z_G，由群代数这个特殊的代数 A 产生的函子/拓扑场论 Z_A），通过这个例子，能更深刻地理解 Scheimbauer lecture**。该系列课程值得细看，已丰富自己在拓扑理论的短板。[量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) 2026-12-19 15:52 崇德苑 209 室
 
