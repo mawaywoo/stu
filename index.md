@@ -3972,9 +3972,11 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [The Classification of Extended Topological Field Theories -Jacob Lurie](https://www.youtube.com/watch?v=svsidHyNk1k&t=5724s) 2026-12-20 19:47 崇德苑 209 室
 
-      **前两节课关于拓扑空间的三角剖分解释得很清晰，而且给出具体的拓扑场论的例子（2-Cob 到 Vec 的函子，即拓扑不变量/函子 Z_G，由群代数这个特殊的代数 A 产生的函子/拓扑场论 Z_A），通过这个例子，能更深刻地理解 Scheimbauer lecture**。该系列课程值得细看，已丰富自己在拓扑理论的短板。[量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) 2026-12-19 15:52 崇德苑 209 室
+1162. **前两节课关于拓扑空间的三角剖分解释得很清晰，而且给出具体的拓扑场论的例子（2-Cob 到 Vec 的函子，即拓扑不变量/函子 Z_G，由群代数这个特殊的代数 A 产生的函子/拓扑场论 Z_A），通过这个例子，能更深刻地理解 Scheimbauer lecture**。该系列课程值得细看，已丰富自己在拓扑理论的短板。[量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) 2026-12-19 15:52 崇德苑 209 室
 
-      [lecture 1 Adrien Brochier](https://www.youtube.com/watch?v=9NXby7koJ_0&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=1) 2026-12-20 20:40 崇德苑 209 室
+      场 = 每一个点赋予一个数值、向量、代数、范畴等；拓扑场 = 就是保持拓扑性质的场，所以不一定保持距离；量子场 = 和量子有关的场。第三节课把拓扑量子场论的定义以及范畴的 graph calculus 讲解得很清楚。2026-12-21 11:29 崇德苑 209 室
+
+1163. [lecture 1 Adrien Brochier](https://www.youtube.com/watch?v=9NXby7koJ_0&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=1) 2026-12-20 20:40 崇德苑 209 室
 
 
       
