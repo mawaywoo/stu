@@ -3983,7 +3983,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [Introduction to Topological Quantum Field Theories](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVU4pvZGnScwgy6EaM1VrVH) 2026-12-21 13:34 崇德苑 209 室
 
-      第三种 M_X 的刻画方式值得学习：**要刻画空间 M_X，可以刻画到它的 maps: K ——> M_X，K 取点、区间等就可以读取 M_X 的点和 path 等信息**，见 23:30，（构造一个空间可以构造它的点、拓扑等，这种方式在 [Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 的第二章中也用到，**值得注意的是，【构造拓扑空间的点可以是很抽象的东西】**，比如是由析层空间构成的，比如是由开区间簇构成的）；**可以用某个具体空间作为原材料（比如单位区间，比如 X 的析层空间）去构建一个新的抽象的空间（如 M_X**）⚠️[John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI)  2026-12-22 13:34 崇德苑 209 室
+      第三种 M_X 的刻画方式值得学习：**要刻画空间 M_X，可以刻画到它的 maps: K ——> M_X，K 取点、区间等就可以读取 M_X 的点和 path 等信息**，见 23:30，（构造一个空间可以构造它的点、拓扑等，这种方式在 [Factorization Homology as a Fully Extended Topological Field Theory](http://www.scheimbauer.at/ScheimbauerThesis.pdf) 的第二章中也用到，**值得注意的是，【构造拓扑空间的点可以是很抽象的东西】**，比如是由析层空间构成的，比如是由开区间簇构成的）；**可以用某个具体空间作为原材料（比如单位区间，比如 X 的析层空间）去构建一个新的抽象的空间（如 M_X**）⚠️ 用某个具体拓扑对象作为原材料去构建一个抽象的拓扑对象（**该抽象的拓扑对象可以理解为 ZOOM IN 版或者“加粗”丰富版**）[John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI)  2026-12-22 13:34 崇德苑 209 室
 
 
 
