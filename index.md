@@ -3976,6 +3976,8 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       **场 = 每一个点赋予一个数值、向量、代数、范畴等；拓扑场 = 就是保持拓扑性质的场，所以不一定保持距离；量子场 = 和量子有关的场**。第三节课把拓扑量子场论的定义以及范畴的 graph calculus 讲解得很清楚。2026-12-21 11:29 崇德苑 209 室
 
+      link 和 link diagram 是不同的，前者是三维的，后者是它的二维图示。 2026-12-22 13:23 崇德苑 209 室
+
 1163. [lecture 1 Adrien Brochier](https://www.youtube.com/watch?v=9NXby7koJ_0&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=1) 2026-12-20 20:40 崇德苑 209 室
 
       [Introduction to Topological Quantum Field Theories](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVU4pvZGnScwgy6EaM1VrVH) 2026-12-21 13:34 崇德苑 209 室
