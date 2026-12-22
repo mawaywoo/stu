@@ -490,6 +490,7 @@ higher category theory, higher topos theory, higher algebra, math physics, quant
 [Peter Haine Condensed categories of points & condensed homotopy types of topoi](https://www.youtube.com/watch?v=ZSLCkRkW64U) | [Claudia Scheimbauer: Towards a SymTFT Using Dualizability (November 19, 2026)](https://www.youtube.com/watch?v=yXJrlGKfiXA) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 1/4, GeoTop Masterclass](https://www.youtube.com/watch?v=yJUHnQRRANk&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=9&t=2659s) |
 [Tashi Walde, Assembly of Constructible Factorization Algebras, 2/4, GeoTop Masterclass](https://www.youtube.com/watch?v=76ReRG9n46c&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=4) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 3/4, GeoTop Masterclass](https://www.youtube.com/watch?v=juFj4MAtlUo&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=3) | [Tashi Walde, Assembly of Constructible Factorization Algebras, 4/4, GeoTop Masterclass](https://www.youtube.com/watch?v=mSDjkhaWKHA&list=PLAMniZX5MiiKLaqLT7t8tFmBf44Sc-NDH&index=1) |
 [播种与收获](https://linguista.cn/library/persons/recoltes-et-semailles-i/) | [量子拓扑导论 Introduction to quantum topology](https://www.bilibili.com/video/BV1vJ41157Yp/?spm_id_from=333.337.search-card.all.click&vd_source=02cc95fa17590f7325fe8cefd48b69e2) | [Introduction to Topological Quantum Field Theories](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVU4pvZGnScwgy6EaM1VrVH) |
+[John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI) | []() | []() |
 []() |
 
 
@@ -3981,6 +3982,9 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 1163. [lecture 1 Adrien Brochier](https://www.youtube.com/watch?v=9NXby7koJ_0&list=PLAMniZX5MiiILPlddbwaTTHCsNi9-rUSB&index=1) 2026-12-20 20:40 崇德苑 209 室
 
       [Introduction to Topological Quantum Field Theories](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVU4pvZGnScwgy6EaM1VrVH) 2026-12-21 13:34 崇德苑 209 室
+
+      [John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI)  2026-12-22 13:34 崇德苑 209 室
+
 
 
       
