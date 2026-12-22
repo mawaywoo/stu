@@ -3983,7 +3983,7 @@ A fibration is a map of simplicial sets with a lifting property against certain 
 
       [Introduction to Topological Quantum Field Theories](https://www.youtube.com/playlist?list=PL-_cKNuVAYAVU4pvZGnScwgy6EaM1VrVH) 2026-12-21 13:34 崇德苑 209 室
 
-      [John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI)  2026-12-22 13:34 崇德苑 209 室
+      第三种 M_X 的刻画方式值得学习：**要刻画空间 M_X，可以刻画到它的 maps: K ——> M_X，K 取点、区间等就可以读取 M_X 的点和 path 等信息**，见 23:30 [John Francis - Factorization homology and the cobordism hypothesis](https://www.youtube.com/watch?v=nHFziSLxCsI)  2026-12-22 13:34 崇德苑 209 室
 
 
 
